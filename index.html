@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heidi Starling</title>
+  <meta name="description" content="Heidi Starling — a personal introduction.">
+  <!-- Keep the site out of search engines. Delete this line if you'd like it to be findable. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<!--
+  HOW TO ADD YOUR PHOTOGRAPHS
+  Each photo spot looks like this:
+      <figure class="photo ratio-4x5"> <div class="ph">...</div> </figure>
+  Replace the whole <div class="ph">…</div> with an image, e.g.
+      <img src="images/portrait.jpg" alt="Heidi by the window">
+  The image fills and crops itself to the frame automatically.
+  Ratios available: ratio-4x5, ratio-3x4, ratio-2x3, ratio-1x1, ratio-3x2, ratio-16x9
+-->
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <a class="wordmark" href="#home" aria-label="Heidi Starling, back to the beginning">Heidi Starling</a>
+  <nav class="nav" aria-label="Primary">
+    <a href="#gallery">Gallery</a>
+    <a href="#possibilities">Possibilities</a>
+    <a href="#meet" class="nav-cta">Meet</a>
+    <div class="nav-drop">
+      <button type="button" class="nav-drop-toggle" aria-expanded="false" aria-controls="etc-menu">Et Cetera<span class="caret" aria-hidden="true"></span></button>
+      <div class="nav-drop-menu" id="etc-menu">
+        <a href="faq.html">FAQ</a>
+        <a href="if-you-insist.html">If You Insist</a>
+      </div>
+    </div>
+  </nav>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <nav aria-label="Mobile">
+    <a href="#gallery"><em>i.</em> Gallery</a>
+    <a href="#possibilities"><em>ii.</em> Possibilities</a>
+    <a href="#meet"><em>iii.</em> Meet</a>
+    <div class="m-etc">
+      <button type="button" class="m-etc-toggle" aria-expanded="false" aria-controls="m-etc-list"><em>iv.</em> Et Cetera<span class="caret" aria-hidden="true"></span></button>
+      <div class="m-etc-list" id="m-etc-list" hidden>
+        <a href="faq.html">FAQ</a>
+        <a href="if-you-insist.html">If You Insist</a>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<main id="main">
+
+  <!-- ============ 1. HOME ============ -->
+  <section class="hero" id="home">
+    <figure class="photo hero-photo">
+      <div class="ph"><span class="ph-label">Photograph</span><span class="ph-note">Hero portrait · tall, 4:5 or 3:4<br>soft window light, looking just past the camera</span></div>
+    </figure>
+    <div class="hero-text">
+      <p class="eyebrow reveal">An introduction, of sorts</p>
+      <h1 class="hero-name reveal">Heidi</h1>
+      <p class="tagline reveal"><em>Well-read. Occasionally well-behaved. Hopelessly romantic.</em></p>
+      <a class="scroll-cue reveal" href="#about">Begin <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+
+  <!-- ============ 2. THE PROFILE (biography, particulars, signature) ============ -->
+  <section class="section about" id="about" aria-label="About Heidi">
+
+    <!-- Biography, part one: text left, photograph right -->
+    <div class="about-grid">
+      <div class="about-lead reveal">
+        <p class="dropcap">My villain origin story begins with a modeling scout, a shopping mall in sleepy New England, and a shiny New York contract promising considerably more excitement than my hometown had to offer.</p>
+        <p>Several years into the enterprise, however, it became increasingly clear that my fondness for late-night pizza and tattoos, coupled with a rather stubborn attachment to personal autonomy, was at odds with the business of cultivating a prescribed appearance. As it turns out, I was more interested in writing the script than following it.</p>
+        <p>Fortunately, I’d had the questionable foresight to earn a degree in poetry along the way, which I eventually put to work writing everything from television commercials to radio spots. Against all reasonable expectations, it turns out poetry is a marketable skill after all.</p>
+      </div>
+      <figure class="photo ratio-3x4 about-photo-a reveal">
+        <div class="ph"><span class="ph-label">Photograph</span><span class="ph-note">About · candid, 3:4</span></div>
+        <figcaption>Lorem ipsum, autumn.</figcaption>
+      </figure>
+    </div>
+
+    <blockquote class="pull reveal">
+      <p>“I was more interested in writing the script than following it.”</p>
+    </blockquote>
+
+    <!-- Biography, part two: photograph left, text right -->
+    <div class="about-grid reverse">
+      <figure class="photo ratio-4x5 about-photo-b reveal">
+        <div class="ph"><span class="ph-label">Photograph</span><span class="ph-note">About · detail or half-portrait, 4:5</span></div>
+        <figcaption>Nulla vitae elit libero.</figcaption>
+      </figure>
+      <div class="about-body reveal">
+        <p>For all my rebellious inclinations, I remain an incurable autodidact. Apollo gets credit for the scholarships and <em>summa cum laude</em> honors; Dionysus, however, has always had a rather persuasive claim on my extracurricular hours.</p>
+        <p>I believe in long dinners, candlelight and bare shoulders, kisses that interrupt perfectly good conversations, and the many pleasures for which no sensible justification need be offered.</p>
+        <p>I see little reason to ration enthusiasm and have never been particularly inclined toward half measures. I love beautiful things, curious minds, wicked humor, and the delicious unpredictability of human chemistry. I love to adore, and I find the art of making someone feel utterly cherished to be one of life’s more delightful pursuits.</p>
+        <p>I have a weakness for men who wear their intelligence lightly, possess impeccable manners and a mischievous imagination, and understand that the pleasures of anticipation are sometimes almost too delicious to hurry. A little irreverence is always welcome.</p>
+        <p class="closing"><em>If this sounds like your particular brand of trouble, I suspect we’ll get along splendidly.</em></p>
+        <p class="signature" aria-label="xoxo, Heidi">
+          <span class="sig-xo">xoxo,</span>
+          <span class="sig-name">Heidi</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- A Few Particulars: text left, photograph right -->
+    <div class="about-grid particulars" id="particulars">
+      <div class="particulars-text">
+        <h2 class="particulars-title reveal">A Few Particulars</h2>
+        <dl class="facts reveal">
+          <div><dt>Age</dt><dd>Mid-30s.</dd></div>
+          <div><dt>Height</dt><dd>5′8½″. And yes, I insist on counting that last half-inch.</dd></div>
+          <div><dt>Heritage</dt><dd>Swedish / Scandinavian. The blonde hair is, somewhat improbably, entirely natural.</dd></div>
+          <div><dt>Dress Size</dt><dd>Usually a 2–4, depending on the designer.</dd></div>
+          <div><dt>Shoe Size</dt><dd>9.</dd></div>
+          <div><dt>Favorite Color</dt><dd>Red.</dd></div>
+          <div><dt>Tattoos</dt><dd>Yes, though I’ve kept them under wraps in my photographs for discretion. Some things are better discovered in person.</dd></div>
+          <div><dt>Literary Affections</dt><dd>David Foster Wallace, Mary Karr, Frank O’Hara, William Carlos Williams… and far too many others for the structural integrity of my bookshelves.</dd></div>
+          <div><dt>My Simple Pleasures</dt><dd>A beautiful sentence, a very good steak, and long walks through Manhattan, brisk in pace and leisurely in spirit.</dd></div>
+          <div><dt>Guilty Pleasures</dt><dd>I reject the premise. Pleasure, in my view, requires no apology.</dd></div>
+          <div><dt>The Way to My Heart</dt><dd>Excellent manners and the ability to make me laugh at an entirely inappropriate moment.</dd></div>
+        </dl>
+      </div>
+      <!-- PHOTO: portrait, 4:5. Replace the <div class="ph">…</div> with <img src="images/your-photo.jpg" alt="…"> -->
+      <figure class="photo ratio-4x5 particulars-photo reveal">
+        <div class="ph"><span class="ph-label">Photograph</span><span class="ph-note">A Few Particulars · portrait, 4:5</span></div>
+      </figure>
+    </div>
+
+    <!-- Closing: signature, then a quiet way onward -->
+    <div class="profile-close">
+      <nav class="explore reveal" aria-label="More to explore">
+        <p class="explore-label">More to explore</p>
+        <ul>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#possibilities">Possibilities</a></li>
+          <li><a href="#meet">Meet</a></li>
+        </ul>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ============ 3. GALLERY ============ -->
+  <section class="section gallery" id="gallery">
+    <header class="section-head reveal">
+      <span class="numeral">i.</span>
+      <h2>Gallery</h2>
+    </header>
+
+    <div class="gallery-grid">
+      <figure class="photo g-wide ratio-3x2 reveal" tabindex="0">
+        <div class="ph"><span class="ph-label">Photograph 01</span><span class="ph-note">Landscape, 3:2 · full width</span></div>
+      </figure>
+      <figure class="photo g-tall ratio-2x3 reveal" tabindex="0">
+        <div class="ph"><span class="ph-label">Photograph 02</span><span class="ph-note">Portrait, 2:3</span></div>
+      </figure>
+      <figure class="photo g-tall offset ratio-4x5 reveal" tabindex="0">
+        <div class="ph"><span class="ph-label">Photograph 03</span><span class="ph-note">Portrait, 4:5</span></div>
+      </figure>
+      <figure class="photo g-narrow ratio-1x1 reveal" tabindex="0">
+        <div class="ph"><span class="ph-label">Photograph 04</span><span class="ph-note">Square, 1:1</span></div>
+      </figure>
+      <figure class="photo g-broad ratio-3x2 reveal" tabindex="0">
+        <div class="ph"><span class="ph-label">Photograph 05</span><span class="ph-note">Landscape, 3:2</span></div>
+      </figure>
+      <figure class="photo g-solo ratio-3x4 reveal" tabindex="0">
+        <div class="ph"><span class="ph-label">Photograph 06</span><span class="ph-note">Portrait, 3:4 · centered</span></div>
+        <figcaption>Lorem ipsum dolor, somewhere quiet.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 5. POSSIBILITIES ============ -->
+  <section class="section possibilities" id="possibilities" aria-labelledby="poss-title">
+    <header class="section-head reveal">
+      <span class="numeral">ii.</span>
+      <h2 id="poss-title">Possibilities</h2>
+    </header>
+
+    <figure class="poss-quote reveal">
+      <blockquote><p>“The suspense is terrible. I hope it will last.”</p></blockquote>
+      <figcaption>— Oscar Wilde</figcaption>
+    </figure>
+
+    <div class="poss-intro reveal">
+      <p class="poss-lede"><em>A few ways we might lose track of time.</em></p>
+      <p>I do love a gentleman with a little imagination. And as my days tend to be rather full, a sense of what you have in mind—and how much time we might spend together—is always appreciated.</p>
+    </div>
+
+    <div class="poss-main">
+      <!-- PHOTO: portrait, 3:4. Replace the <div class="ph">…</div> with <img src="images/your-photo.jpg" alt="…"> -->
+      <figure class="photo ratio-3x4 poss-photo reveal">
+        <div class="ph"><span class="ph-label">Photograph</span><span class="ph-note">Possibilities · portrait, 3:4</span></div>
+      </figure>
+
+      <div class="poss-list-wrap">
+        <ol class="poss-list">
+          <li class="reveal">
+            <span class="poss-time">A Couple of Hours</span>
+            <h3 class="poss-title">A First Spark</h3>
+          </li>
+          <li class="reveal">
+            <span class="poss-time">Three Hours</span>
+            <h3 class="poss-title">Dinner &amp; Other Distractions</h3>
+          </li>
+          <li class="reveal">
+            <span class="poss-time">Four Hours</span>
+            <h3 class="poss-title">A Bona Fide Adventure</h3>
+          </li>
+          <li class="reveal">
+            <span class="poss-time">A Little Longer… or a Lot</span>
+            <h3 class="poss-title">Let’s Get Splendidly Lost</h3>
+          </li>
+        </ol>
+        <a class="btn poss-btn reveal" href="#meet">Meet Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. MEET ============ -->
+  <section class="section meet" id="meet" aria-labelledby="meet-title">
+
+    <header class="section-head reveal">
+      <span class="numeral">iii.</span>
+      <p class="meet-eyebrow">Before We Meet</p>
+      <h2 id="meet-title">The Art of Introduction</h2>
+    </header>
+
+    <div class="meet-column">
+
+      <div class="meet-intro reveal">
+        <p>While I have a healthy appetite for adventure, I take my personal safety seriously. A little mystery can be delightful, but I’d prefer to know who’s sitting across the dinner table.</p>
+        <p>These little formalities aren’t meant to diminish the romance of a first encounter. Quite the opposite. Once they’re out of the way, we can devote our attention to far more interesting things.</p>
+      </div>
+
+      <div class="screening">
+        <header class="screening-head reveal">
+          <h3>A Note on Screening &amp; Discretion</h3>
+          <p>Before arranging a meeting, I ask gentlemen to provide <strong>at least one</strong> of the following forms of verification:</p>
+        </header>
+
+        <ol class="methods">
+          <li class="method reveal">
+            <span class="method-num" aria-hidden="true">01</span>
+            <h4>Professional Verification</h4>
+            <p>A LinkedIn profile, established professional website, or publicly available professional biography.</p>
+            <p>To ensure that you are indeed the gentleman behind the credentials, I may request a brief confirmation through an established professional communication channel.</p>
+          </li>
+          <li class="method reveal">
+            <span class="method-num" aria-hidden="true">02</span>
+            <h4>A Recent Reference</h4>
+            <p>A reference from someone you’ve spent time with within the past year who can speak to your character and discretion.</p>
+            <p>Please include their name, website or public profile (if available), and email address, with their permission.</p>
+          </li>
+        </ol>
+
+        <p class="discretion reveal"><em>I consider discretion one of the finer expressions of good manners. Your privacy will be treated with the utmost care, and I hope you’ll regard mine with equal consideration.</em></p>
+      </div>
+
+    </div>
+
+    <!-- PHOTO: replace the <div class="ph">…</div> with <img src="images/your-photo.jpg" alt="…"> -->
+    <figure class="photo ratio-4x5 meet-photo reveal">
+      <div class="ph"><span class="ph-label">Photograph</span><span class="ph-note">Before We Meet · portrait, 4:5<br>candlelight, soft and intimate</span></div>
+      <figcaption>Lorem ipsum, by candlelight.</figcaption>
+    </figure>
+
+    <div class="meet-column">
+      <div class="shall-we reveal">
+        <h3>Shall We?</h3>
+        <p>If you’re inclined to make my acquaintance, I’d be delighted to hear from you.</p>
+        <p>Please introduce yourself, include your preferred verification details, and tell me a little about what you have in mind.</p>
+        <p>Be generous with the details. I do so enjoy a thoughtful introduction, and I’d love nothing more than to find myself positively impatient to meet you.</p>
+      </div>
+    </div>
+
+    <div class="correspondence reveal">
+      <p class="await"><em>I await your correspondence…</em></p>
+      <a class="meet-email" href="mailto:missheidistarling@protonmail.com">missheidistarling<wbr>@protonmail.com</a>
+      <button type="button" class="copy-email" data-email="missheidistarling@protonmail.com">Copy Email Address</button>
+      <p class="copy-status" role="status" aria-live="polite"></p>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p class="footer-name">Heidi Starling</p>
+  <p class="footer-line"><em>Lorem ipsum dolor sit amet.</em></p>
+  <a href="#home" class="to-top">Back to top ↑</a>
+</footer>
+
+<!-- Lightbox for the gallery -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" aria-label="Close">×</button>
+  <button class="lb-prev" aria-label="Previous">←</button>
+  <div class="lb-stage"></div>
+  <button class="lb-next" aria-label="Next">→</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
