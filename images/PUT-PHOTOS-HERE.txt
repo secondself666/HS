@@ -1,0 +1,22 @@
+Put these 15 photos in this folder, named exactly as below.
+Capital letters, spaces and the .jpg ending must match.
+
+Homepage
+  Hero ................ DSC_9063Retouch.jpg        (Pink hero)
+  Biography, part 1 ... DSC_8695Retouch.jpg        (Red shirt)  <- check this name
+  Biography, part 2 ... DSC_9039Retouch.jpg        (Pink standing)
+  A Few Particulars ... DSC_8859Retouch.jpg        (Jeans + red)
+  Gallery 1 ........... DSC_8829Retouch blur2.jpg  (Red shirt 2)
+  Gallery 2 ........... DSC_9061Retouch.jpg        (Pink standing 2)
+  Gallery 3 ........... DSC_8870Retouch.jpg        (Jeans + red 2)
+  Gallery 4 ........... DSC_8487Retouch.jpg        (Black 3)
+  Gallery 5 ........... DSC_8661Retouch.jpg        (Another black)
+  Gallery 6 ........... DSC_8600Retouch.jpg        (White 2)
+  Gallery 7 ........... DSC_8774Retouch.jpg        (Beige)
+  Possibilities ....... DSC_8969Retouch.jpg        (Red bow)
+  Meet ................ DSC_8580Retouch.jpg        (White)
+
+FAQ page .............. DSC_8436Retouch.jpg        (Black)
+If You Insist page .... DSC_8445Retouch.jpg        (Black 2)
+
+You can delete this note once the photos are in.
